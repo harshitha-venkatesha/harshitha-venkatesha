@@ -18,9 +18,11 @@ I am Harshitha D V — a Computer passionate Science Engineering graduate who en
 ### 🚀 Featured Projects & Experience
 
 - Loan Eligibility Prediction System (Ideonix Solutions Internship)
-   .Built an end-to-end Flask web application integrated with a Random Forest machine learning model to predict loan eligibility.
+  
+  * Built an end-to-end Flask web application integrated with a Random Forest machine learning model to predict loan eligibility.
 - Deep Learning Models for Stroke Identification Through Neuroimage Analysis (Academic Project)
-  .Developed and compared CNN, VGG16, and ResNet50 architectures using Python and TensorFlow to classify MRI scans into Ischemic Stroke, Hemorrhagic Stroke, and Normal categories.
+  
+  * Developed and compared CNN, VGG16, and ResNet50 architectures using Python and TensorFlow to classify MRI scans into Ischemic Stroke, Hemorrhagic Stroke, and Normal categories.
 
 ### 🏆 Certifications
 
